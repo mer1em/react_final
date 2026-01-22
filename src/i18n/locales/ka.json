@@ -1,0 +1,65 @@
+{
+  "common": {
+    "home": "მთავარი",
+    "saved": "შენახული",
+    "schedule": "განრიგი",
+    "profile": "პროფილი",
+    "search": "მოძებნე მედიკამენტი...",
+    "viewAll": "ყველას ნახვა",
+    "add": "დამატება",
+    "remove": "წაშლა",
+    "save": "შენახვა",
+    "cancel": "გაუქმება",
+    "loading": "იტვირთება...",
+    "noResults": "შედეგები არ მოიძებნა",
+    "tryAgain": "თავიდან სცადე"
+  },
+  "home": {
+    "location": "ლოკაცია",
+    "tbilisi": "თბილისი, საქართველო",
+    "categories": "კატეგორიები",
+    "bestSellers": "ბესტსელერები",
+    "allProducts": "ყველა პროდუქტი",
+    "featured": "რჩეული",
+    "heroBannerTitle": "აფთიაქის ფასდაკლება",
+    "heroBannerSubtitle": "ხარისხიანი მედიკამენტები საუკეთესო ფასად"
+  },
+  "categories": {
+    "all": "ყველა",
+    "antibiotics": "ანტიბიოტიკები",
+    "analgesics": "ანალგეტიკები",
+    "vitamins": "ვიტამინები",
+    "supplements": "დანამატები",
+    "skincare": "კანის მოვლა"
+  },
+  "saved": {
+    "title": "შენახული მედიკამენტები",
+    "empty": "შენახული მედიკამენტები არ არის",
+    "emptyDescription": "დაათვალიერე პროდუქტები და შეინახე ფავორიტები"
+  },
+  "profile": {
+    "title": "პროფილი",
+    "account": "ანგარიში",
+    "premiumPlan": "პრემიუმ გეგმა",
+    "accountManagement": "ანგარიშის მართვა",
+    "notificationSettings": "შეტყობინებების პარამეტრები",
+    "privacySecurity": "კონფიდენციალურობა",
+    "languageRegion": "ენა და რეგიონი",
+    "appearance": "იერსახე",
+    "darkMode": "მუქი რეჟიმი",
+    "lightMode": "ნათელი რეჟიმი",
+    "other": "სხვა",
+    "logout": "გასვლა",
+    "version": "ვერსია"
+  },
+  "product": {
+    "addToCart": "კალათაში დამატება",
+    "addedToSaved": "შენახულებში დაემატა",
+    "removedFromSaved": "შენახულებიდან წაიშალა",
+    "quantity": "რაოდენობა",
+    "description": "აღწერა",
+    "ingredients": "ინგრედიენტები",
+    "dosage": "დოზირება"
+  },
+  "currency": "₾"
+}

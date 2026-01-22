@@ -1,0 +1,65 @@
+{
+  "common": {
+    "home": "Home",
+    "saved": "Saved",
+    "schedule": "Schedule",
+    "profile": "Profile",
+    "search": "Search medicines...",
+    "viewAll": "View All",
+    "add": "Add",
+    "remove": "Remove",
+    "save": "Save",
+    "cancel": "Cancel",
+    "loading": "Loading...",
+    "noResults": "No results found",
+    "tryAgain": "Try Again"
+  },
+  "home": {
+    "location": "Location",
+    "tbilisi": "Tbilisi, Georgia",
+    "categories": "Categories",
+    "bestSellers": "Best Sellers",
+    "allProducts": "All Products",
+    "featured": "Featured",
+    "heroBannerTitle": "Pharmacy Sale",
+    "heroBannerSubtitle": "Quality medicines at the best prices"
+  },
+  "categories": {
+    "all": "All",
+    "antibiotics": "Antibiotics",
+    "analgesics": "Analgesics",
+    "vitamins": "Vitamins",
+    "supplements": "Supplements",
+    "skincare": "Skincare"
+  },
+  "saved": {
+    "title": "Saved Medicines",
+    "empty": "No saved medicines yet",
+    "emptyDescription": "Browse products and save your favorites"
+  },
+  "profile": {
+    "title": "Profile",
+    "account": "Account",
+    "premiumPlan": "Premium Plan",
+    "accountManagement": "Account Management",
+    "notificationSettings": "Notification Settings",
+    "privacySecurity": "Privacy & Security",
+    "languageRegion": "Language & Region",
+    "appearance": "Appearance",
+    "darkMode": "Dark Mode",
+    "lightMode": "Light Mode",
+    "other": "Other",
+    "logout": "Logout",
+    "version": "Version"
+  },
+  "product": {
+    "addToCart": "Add to Cart",
+    "addedToSaved": "Added to saved",
+    "removedFromSaved": "Removed from saved",
+    "quantity": "Quantity",
+    "description": "Description",
+    "ingredients": "Ingredients",
+    "dosage": "Dosage"
+  },
+  "currency": "GEL"
+}
